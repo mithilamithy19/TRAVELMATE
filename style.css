@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f4f7fb; color: #243047; }
+.topbar { background: #123c69; color: white; padding: 22px max(5%, calc((100% - 1100px)/2)); display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.topbar h1 { margin: 0; font-size: 27px; }
+.topbar p { margin: 5px 0 0; color: #dbeafe; }
+.currency { font-size: 14px; color: #e4efff; }
+.container { max-width: 1100px; margin: 28px auto; padding: 0 18px; }
+.panel, .summary-card { background: white; border-radius: 12px; padding: 22px; box-shadow: 0 3px 15px rgba(30, 55, 90, .07); }
+.panel { margin-bottom: 22px; }
+h2 { margin: 0 0 18px; font-size: 20px; }
+.trip-picker form { display: flex; align-items: center; gap: 16px; }
+label { display: block; font-weight: 600; margin: 12px 0 7px; }
+select, input { width: 100%; padding: 11px 12px; border: 1px solid #ccd5e2; border-radius: 7px; background: white; font: inherit; }
+.trip-picker select { max-width: 420px; }
+.summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 22px; }
+.summary-card span { display: block; color: #64748b; font-size: 14px; margin-bottom: 10px; }
+.summary-card strong { font-size: 25px; }
+.positive { color: #13804a; } .negative { color: #c0392b; }
+.content-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 22px; }
+.expense-form button, button { border: 0; border-radius: 7px; padding: 11px 17px; background: #1769aa; color: white; font-weight: 700; cursor: pointer; margin-top: 16px; }
+.expense-form button:hover { background: #0f548b; }
+.hint, .muted { color: #718096; font-size: 13px; }
+.category-row { display: flex; justify-content: space-between; padding: 13px 0; border-bottom: 1px solid #edf0f5; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 650px; }
+th, td { padding: 13px 10px; border-bottom: 1px solid #edf0f5; text-align: left; font-size: 14px; }
+th { color: #64748b; background: #f8fafc; }
+.badge { display: inline-block; background: #e8f2fc; color: #14558b; padding: 5px 9px; border-radius: 20px; font-size: 12px; }
+.delete-btn { margin: 0; padding: 7px 11px; background: #c0392b; }
+.alert { padding: 12px 15px; border-radius: 8px; margin-bottom: 15px; }
+.success { background: #e5f7ec; color: #176b3a; } .error { background: #fdebea; color: #9e2d25; }
+footer { text-align: center; padding: 20px; color: #8490a3; font-size: 13px; }
+@media (max-width: 760px) { .summary-grid, .content-grid { grid-template-columns: 1fr; } .topbar { align-items: flex-start; flex-direction: column; } .trip-picker form { align-items: flex-start; flex-direction: column; } }
