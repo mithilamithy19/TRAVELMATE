@@ -34,6 +34,10 @@ $trips = $stmt->fetchAll();
             <p>End Date: <?= h($trip['end_date']) ?></p>
 
             <p>Estimated Budget: <?= h($trip['estimated_budget']) ?></p>
+            <p class="mt-3">
+                <a class="btn btn-sm btn-outline-primary" href="destinations.php?trip_id=<?= (int)$trip['trip_id'] ?>">Manage Destinations</a>
+                <a class="btn btn-sm btn-outline-success" href="events.php?trip_id=<?= (int)$trip['trip_id'] ?>">Plan Events</a>
+            </p>
             <a href="edit_trip.php?id=<?= h($trip['trip_id']) ?>">Edit Trip</a>
             <a href="delete_trip.php?id=<?= h($trip['trip_id']) ?>"
    style="color:red; margin-left:10px;">
